@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Biswajeet/OneDrive/Desktop/ALLFreelance/webMistri/src/app/%28client%29/layout.tsx"],"sourcesContent":["import React from \"react\";\r\nimport \"../globals.css\";\r\n\r\nexport default function ClientLayout({\r\n  children,\r\n}: {\r\n  children: React.ReactNode;\r\n}) {\r\n  return (\r\n    <>\r\n      <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\r\n      <link\r\n        rel=\"preconnect\"\r\n        href=\"https://fonts.gstatic.com\"\r\n        crossOrigin=\"anonymous\"\r\n      />\r\n      <link\r\n        href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@700;800;900&display=swap\"\r\n        rel=\"stylesheet\"\r\n      />\r\n      <main className=\"bg-gray-hero antialiased\">{children}</main>\r\n    </>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;;;;AAGe,SAAS,aAAa,EACnC,QAAQ,EAGT;IACC,qBACE;;0BACE,8OAAC;gBAAK,KAAI;gBAAa,MAAK;;;;;;0BAC5B,8OAAC;gBACC,KAAI;gBACJ,MAAK;gBACL,aAAY;;;;;;0BAEd,8OAAC;gBACC,MAAK;gBACL,KAAI;;;;;;0BAEN,8OAAC;gBAAK,WAAU;0BAA4B;;;;;;;;AAGlD"}}]
+}

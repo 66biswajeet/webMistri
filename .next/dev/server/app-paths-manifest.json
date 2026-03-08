@@ -1,0 +1,10 @@
+{
+  "/(client)/contact/page": "app/(client)/contact/page.js",
+  "/(client)/page": "app/(client)/page.js",
+  "/(client)/projects/page": "app/(client)/projects/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/feature-section/page": "app/admin/feature-section/page.js",
+  "/admin/projects/page": "app/admin/projects/page.js",
+  "/api/features/route": "app/api/features/route.js",
+  "/api/projects/route": "app/api/projects/route.js"
+}

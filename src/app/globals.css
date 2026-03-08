@@ -1,0 +1,45 @@
+/* Tailwind v4 entry point */
+@import "tailwindcss";
+
+/* Tell Tailwind v4 where to scan for class usage */
+@source "../";
+
+/* ─── Custom design tokens (replaces tailwind.config.ts in v4) ── */
+@theme {
+  --color-lime-accent: #c5ff00;
+  --color-dark-hero: #111111;
+  --color-gray-hero: #f8f8f8;
+  --color-gray-card: #ebebeb;
+
+  --font-family-sans: "Inter", system-ui, sans-serif;
+  --font-family-display: "Poppins", "Inter", system-ui, sans-serif;
+
+  --animate-spin-slow: spin-slow 12s linear infinite;
+  --keyframes-spin-slow-from: rotate(0deg);
+  --keyframes-spin-slow-to: rotate(360deg);
+}
+
+/* ─── Spin keyframe ───────────────────────────────────────────── */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ─── Smooth scrolling & box-sizing reset ────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* ─── Strip default link underlines ─────────────────────────── */
+a {
+  text-decoration: none;
+}

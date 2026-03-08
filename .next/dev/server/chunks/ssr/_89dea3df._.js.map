@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Biswajeet/OneDrive/Desktop/ALLFreelance/webMistri/src/app/%28admin%29/layout.tsx"],"sourcesContent":["import React from \"react\";\r\n\r\nexport default function AdminLayout({\r\n  children,\r\n}: {\r\n  children: React.ReactNode;\r\n}) {\r\n  return (\r\n    <html>\r\n      <body>\r\n        <aside>Sidebar (admin)</aside>\r\n        <div>\r\n          <header>Admin Header</header>\r\n          <main>{children}</main>\r\n        </div>\r\n      </body>\r\n    </html>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;;;AAEe,SAAS,YAAY,EAClC,QAAQ,EAGT;IACC,qBACE,8OAAC;kBACC,cAAA,8OAAC;;8BACC,8OAAC;8BAAM;;;;;;8BACP,8OAAC;;sCACC,8OAAC;sCAAO;;;;;;sCACR,8OAAC;sCAAM;;;;;;;;;;;;;;;;;;;;;;;AAKjB"}},
+    {"offset": {"line": 59, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Biswajeet/OneDrive/Desktop/ALLFreelance/webMistri/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,4HACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}
