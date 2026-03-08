@@ -25,7 +25,7 @@ export async function POST(req: Request, { params }: RouteParams) {
     await CmsSection.findOneAndUpdate(
       { section },
       { data: body, updatedAt: new Date() },
-      { upsert: true, new: true }
+      { upsert: true, new: true },
     );
     return NextResponse.json({ success: true });
   } catch {

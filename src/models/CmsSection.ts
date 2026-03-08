@@ -11,7 +11,7 @@ const CmsSectionSchema = new Schema<ICmsSection>(
     section: { type: String, required: true, unique: true, index: true },
     data: { type: Schema.Types.Mixed, default: {} },
   },
-  { timestamps: true }
+  { timestamps: true },
 );
 
 const CmsSection: Model<ICmsSection> =

@@ -16,7 +16,7 @@ export default function HeroSection() {
     <section className="relative min-h-screen bg-white overflow-hidden">
       {/* ══════════ NAVBAR ══════════════════════════════════════ */}
 
-      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-8 md:py-12 lg:py-20 pt-6 md:pt-8">
+      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-8 md:py-12 lg:py-20 pt-14 md:pt-8">
         {/* ══════════ HERO IMAGE ══════════════════════════════════ */}
         <div className="flex justify-center mb-8 md:mb-12 lg:mb-14">
           <div className="relative w-full max-w-4xl lg:max-w-4xl xl:max-w-5xl">

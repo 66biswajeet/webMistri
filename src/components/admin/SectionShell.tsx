@@ -15,7 +15,13 @@ interface SectionShellProps {
   children: React.ReactNode;
 }
 
-export function Toast({ message, type }: { message: string; type: "success" | "error" }) {
+export function Toast({
+  message,
+  type,
+}: {
+  message: string;
+  type: "success" | "error";
+}) {
   return (
     <div
       className="fixed bottom-6 right-6 z-50 flex items-center gap-2 px-4 py-3 rounded-xl shadow-lg text-sm font-medium"
@@ -25,7 +31,11 @@ export function Toast({ message, type }: { message: string; type: "success" | "e
         border: `1px solid ${type === "success" ? "#b7f0d3" : "#f5c6c6"}`,
       }}
     >
-      {type === "success" ? <CheckCircle size={16} /> : <AlertCircle size={16} />}
+      {type === "success" ? (
+        <CheckCircle size={16} />
+      ) : (
+        <AlertCircle size={16} />
+      )}
       {message}
     </div>
   );
@@ -47,7 +57,13 @@ export function SaveButton({
       onClick={onClick}
       disabled={!dirty || saving}
       style={{
-        backgroundColor: saving ? "#e5e2da" : saved ? "#4ade80" : dirty ? "#c8f135" : "#e5e2da",
+        backgroundColor: saving
+          ? "#e5e2da"
+          : saved
+            ? "#4ade80"
+            : dirty
+              ? "#c8f135"
+              : "#e5e2da",
         color: dirty && !saving ? "#0d0d0d" : "#9ca3af",
         border: "none",
         borderRadius: 999,
@@ -102,8 +118,15 @@ export default function SectionShell({
   return (
     <div>
       {/* Breadcrumb */}
-      <nav className="flex items-center gap-1.5 text-sm mb-6" style={{ color: "#6b7280" }}>
-        <Link href="/admin/dashboard" style={{ color: "#6b7280" }} className="hover:underline">
+      <nav
+        className="flex items-center gap-1.5 text-sm mb-6"
+        style={{ color: "#6b7280" }}
+      >
+        <Link
+          href="/admin/dashboard"
+          style={{ color: "#6b7280" }}
+          className="hover:underline"
+        >
           Dashboard
         </Link>
         <span>/</span>
@@ -113,21 +136,45 @@ export default function SectionShell({
       {/* Page header */}
       <div className="flex flex-wrap items-start justify-between gap-4 mb-8">
         <div>
-          <h1 style={{ fontFamily: "'Syne', sans-serif", fontSize: 28, fontWeight: 800, color: "#0d0d0d", lineHeight: 1.2 }}>
+          <h1
+            style={{
+              fontFamily: "'Syne', sans-serif",
+              fontSize: 28,
+              fontWeight: 800,
+              color: "#0d0d0d",
+              lineHeight: 1.2,
+            }}
+          >
             {title}
           </h1>
-          <p style={{ color: "#6b7280", marginTop: 4, fontSize: 14, fontFamily: "'DM Sans', sans-serif" }}>
+          <p
+            style={{
+              color: "#6b7280",
+              marginTop: 4,
+              fontSize: 14,
+              fontFamily: "'DM Sans', sans-serif",
+            }}
+          >
             {description}
           </p>
         </div>
-        <SaveButton dirty={dirty} saving={saving} saved={saved} onClick={onSave} />
+        <SaveButton
+          dirty={dirty}
+          saving={saving}
+          saved={saved}
+          onClick={onSave}
+        />
       </div>
 
       {children}
 
       {showToast && (
         <Toast
-          message={toastType === "success" ? "Changes saved successfully!" : error || "Save failed."}
+          message={
+            toastType === "success"
+              ? "Changes saved successfully!"
+              : error || "Save failed."
+          }
           type={toastType}
         />
       )}
@@ -136,7 +183,13 @@ export default function SectionShell({
 }
 
 /* Reusable card wrapper */
-export function AdminCard({ label, children }: { label?: string; children: React.ReactNode }) {
+export function AdminCard({
+  label,
+  children,
+}: {
+  label?: string;
+  children: React.ReactNode;
+}) {
   return (
     <div
       style={{
@@ -148,8 +201,18 @@ export function AdminCard({ label, children }: { label?: string; children: React
       }}
     >
       {label && (
-        <div style={{ padding: "14px 24px", borderBottom: "1px solid #f0ede8" }}>
-          <span style={{ fontSize: 12, fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.07em", color: "#9ca3af" }}>
+        <div
+          style={{ padding: "14px 24px", borderBottom: "1px solid #f0ede8" }}
+        >
+          <span
+            style={{
+              fontSize: 12,
+              fontWeight: 600,
+              textTransform: "uppercase",
+              letterSpacing: "0.07em",
+              color: "#9ca3af",
+            }}
+          >
             {label}
           </span>
         </div>
@@ -160,10 +223,25 @@ export function AdminCard({ label, children }: { label?: string; children: React
 }
 
 /* Reusable field components */
-export function Field({ label, children }: { label: string; children: React.ReactNode }) {
+export function Field({
+  label,
+  children,
+}: {
+  label: string;
+  children: React.ReactNode;
+}) {
   return (
     <div style={{ marginBottom: 18 }}>
-      <label style={{ display: "block", fontSize: 13, fontWeight: 500, color: "#374151", marginBottom: 6, fontFamily: "'DM Sans', sans-serif" }}>
+      <label
+        style={{
+          display: "block",
+          fontSize: 13,
+          fontWeight: 500,
+          color: "#374151",
+          marginBottom: 6,
+          fontFamily: "'DM Sans', sans-serif",
+        }}
+      >
         {label}
       </label>
       {children}
