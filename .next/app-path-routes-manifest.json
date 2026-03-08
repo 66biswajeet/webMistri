@@ -1,0 +1,23 @@
+{
+  "/(client)/contact/page": "/contact",
+  "/(client)/page": "/",
+  "/(client)/projects/[id]/page": "/projects/[id]",
+  "/(client)/projects/page": "/projects",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/dashboard/page": "/admin/dashboard",
+  "/admin/faqs/page": "/admin/faqs",
+  "/admin/feature-section/editor/[id]/page": "/admin/feature-section/editor/[id]",
+  "/admin/feature-section/editor/page": "/admin/feature-section/editor",
+  "/admin/feature-section/page": "/admin/feature-section",
+  "/admin/footer/page": "/admin/footer",
+  "/admin/hero-section/page": "/admin/hero-section",
+  "/admin/login/page": "/admin/login",
+  "/admin/projects/page": "/admin/projects",
+  "/admin/seo-settings/page": "/admin/seo-settings",
+  "/api/[section]/route": "/api/[section]",
+  "/api/auth/route": "/api/auth",
+  "/api/features/route": "/api/features",
+  "/api/projects/route": "/api/projects",
+  "/features/[id]/page": "/features/[id]"
+}

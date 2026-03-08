@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/admin/layout,_N_T_/admin/hero-section/layout,_N_T_/admin/hero-section/page,_N_T_/admin/hero-section"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/admin/hero-section/__PAGE__",
+    "/admin/hero-section",
+    "/admin",
+    "/_index",
+    "/_head"
+  ]
+}

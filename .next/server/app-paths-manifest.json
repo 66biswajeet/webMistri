@@ -1,0 +1,23 @@
+{
+  "/(client)/contact/page": "app/(client)/contact/page.js",
+  "/(client)/page": "app/(client)/page.js",
+  "/(client)/projects/[id]/page": "app/(client)/projects/[id]/page.js",
+  "/(client)/projects/page": "app/(client)/projects/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/dashboard/page": "app/admin/dashboard/page.js",
+  "/admin/faqs/page": "app/admin/faqs/page.js",
+  "/admin/feature-section/editor/[id]/page": "app/admin/feature-section/editor/[id]/page.js",
+  "/admin/feature-section/editor/page": "app/admin/feature-section/editor/page.js",
+  "/admin/feature-section/page": "app/admin/feature-section/page.js",
+  "/admin/footer/page": "app/admin/footer/page.js",
+  "/admin/hero-section/page": "app/admin/hero-section/page.js",
+  "/admin/login/page": "app/admin/login/page.js",
+  "/admin/projects/page": "app/admin/projects/page.js",
+  "/admin/seo-settings/page": "app/admin/seo-settings/page.js",
+  "/api/[section]/route": "app/api/[section]/route.js",
+  "/api/auth/route": "app/api/auth/route.js",
+  "/api/features/route": "app/api/features/route.js",
+  "/api/projects/route": "app/api/projects/route.js",
+  "/features/[id]/page": "app/features/[id]/page.js"
+}
