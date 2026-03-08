@@ -34,6 +34,7 @@ export async function GET() {
 
     return NextResponse.json(features);
   } catch (err) {
+    console.error("GET /api/features error", err);
     return NextResponse.json(
       { error: "Failed to read features" },
       { status: 500 },
