@@ -17,18 +17,34 @@ export default function HeroSection() {
       {/* ══════════ NAVBAR ══════════════════════════════════════ */}
 
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-8 md:py-12 lg:py-20 pt-14 md:pt-8">
-        {/* ══════════ HERO IMAGE ══════════════════════════════════ */}
-        <div className="flex justify-center mb-8 md:mb-12 lg:mb-14">
+        {/* ══════════ HERO IMAGE (MOBILE) ════════════════════════ */}
+        <div className="flex justify-center mb-8 md:mb-12 lg:mb-14 md:hidden">
+          <div className="relative w-full max-w-md h-[70vh]">
+            <div className="relative w-full h-full rounded-xl overflow-hidden">
+              <Image
+                src="/assets/phoneMistri3.jpg"
+                alt="WebMistri on mobile"
+                fill
+                sizes="100vw"
+                className="object-cover"
+                priority
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* ══════════ HERO IMAGE (DESKTOP/TABLET) ════════════════ */}
+        <div className="hidden md:flex justify-center mb-8 md:mb-12 lg:mb-14">
           <div className="relative w-full max-w-4xl lg:max-w-4xl xl:max-w-5xl">
             <div
-              className="relative w-full rounded-xl overflow-hidden "
+              className="relative w-full rounded-xl overflow-hidden"
               style={{ paddingBottom: "66.6667%" }}
             >
               <Image
                 src="/assets/mistriWeb.jpg"
                 alt="Build your Startup with WebMistri"
                 fill
-                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 90vw, 1200px"
+                sizes="(max-width: 1024px) 90vw, 1200px"
                 className="object-contain"
                 priority
               />

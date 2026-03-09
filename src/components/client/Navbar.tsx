@@ -15,7 +15,10 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16 md:hidden relative">
           <div className="w-8" />
 
-          <Link href="/" className="absolute left-1/2 -translate-x-1/2 flex items-center">
+          <Link
+            href="/"
+            className="absolute left-1/2 -translate-x-1/2 flex items-center"
+          >
             <svg
               viewBox="0 0 40 40"
               className="w-7 h-7"
